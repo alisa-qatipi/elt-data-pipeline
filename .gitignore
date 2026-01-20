@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+# Data
+/data/raw/*.csv
+/data/silver/
+/data/gold/
+# VS Code
+.vscode/
+# Docker
+*.log
+docker/init/*.sql
